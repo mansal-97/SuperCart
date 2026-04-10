@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="auth_screen_horizontal_inset">24dp</dimen>
+    <dimen name="nav_drawer_horizontal_inset">24dp</dimen>
+    <dimen name="nav_drawer_item_padding_vertical">14dp</dimen>
+</resources>

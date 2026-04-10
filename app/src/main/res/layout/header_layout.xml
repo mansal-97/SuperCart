@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/nav_drawer_horizontal_inset"
+    android:paddingTop="40dp"
+    android:paddingEnd="@dimen/nav_drawer_horizontal_inset"
+    android:paddingBottom="4dp">
+
+    <TextView
+        android:id="@+id/nameTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:text="@string/nav_header_welcome_generic"
+        android:textColor="@color/drawer_accent_orange"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        tools:text="Welcome John" />
+
+    <TextView
+        android:id="@+id/emailTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="start"
+        android:textColor="@color/drawer_menu_text"
+        android:textSize="14sp"
+        tools:text="john.parker@gmail.com" />
+
+    <TextView
+        android:id="@+id/phoneTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="start"
+        android:textColor="@color/drawer_menu_text"
+        android:textSize="14sp"
+        tools:text="+1 8789 8582 41" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="20dp"
+        android:background="@color/drawer_divider" />
+</LinearLayout>

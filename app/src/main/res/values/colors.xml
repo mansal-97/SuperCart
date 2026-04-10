@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#00A8FF</color>
+    <color name="login_input_stroke">#81D4FA</color>
+    <color name="login_field_label">#757575</color>
+    <!-- Light gray-blue labels (register and similar auth screens) -->
+    <color name="register_field_label">#78909C</color>
+    <color name="login_link_orange">#FF8C69</color>
+    <color name="brand_accent_red">#E53935</color>
+    <color name="auth_icon_circle_fill">#E1F5FE</color>
+    <color name="auth_screen_bg">#FFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tab_text_normal">#CCFFFFFF</color>
+    <color name="tab_text_selected">#FFFFFFFF</color>
+    <color name="tab_on_light_unselected">#757575</color>
+    <!-- Navigation drawer -->
+    <color name="drawer_accent_orange">#FF7043</color>
+    <color name="drawer_menu_text">#546E7A</color>
+    <color name="drawer_divider">#E0E0E0</color>
+    <color name="search_screen_background">#F3F4F8</color>
+    <!-- Category sub-tabs (Android / iPhones / …) -->
+    <color name="category_tab_inactive">#9E9E9E</color>
+    <color name="category_tab_active">#757575</color>
+    <color name="spec_label_light">#B0B0B0</color>
+    <color name="spec_value_dark">#424242</color>
+    <color name="review_user_name">#333E48</color>
+    <color name="review_body_text">#707070</color>
+    <color name="review_headline_orange">#FF9F43</color>
+    <color name="cart_item_description">#616161</color>
+    <!-- Add address dialog -->
+    <color name="address_dialog_title">#1A2B3C</color>
+    <color name="address_dialog_input_stroke">#42A5F5</color>
+    <color name="address_dialog_hint">#B0BEC5</color>
+</resources>
